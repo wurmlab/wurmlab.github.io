@@ -89,18 +89,23 @@ comments: false
 
     <section>
       <h2>Milestones</h2>
+      {% assign milestones = site.data.milestones | sort: "date" | reverse %}
+      {% assign visible_count = 7 %}
       <ul class="milestones">
-        <li><time datetime="2026-12-04">4 December 2026</time>
-          <a href="https://sensibee.io/blog/european-bee-award-2026">Sensibee announces its European Bee Award</a></li>
-        <li><time datetime="2026-09-21">21 September 2026</time>
-          <a href="https://engineeringecosystemresilience.org/updates/accelerated-adaptation-funded-projects/">ARIA introduces the first Accelerated Adaptation teams</a></li>
-        <li><time datetime="2022-02-03">3 February 2022</time>
-          <a href="/publications/wild-bee-adapts-to-environment-population-genomics/">Wild bumblebee genomes reveal signs of recent adaptation</a></li>
-        <li><time datetime="2019">2019</time>
-          <a href="https://doi.org/10.1093/molbev/msz185">The team publishes the SequenceServer paper</a></li>
-        <li><time datetime="2013">2013</time>
-          <a href="https://doi.org/10.1038/nature11832">Discovery of the fire ant social chromosome</a></li>
+        {% for item in milestones limit: visible_count %}
+          {% include milestone.html %}
+        {% endfor %}
       </ul>
+      {% if milestones.size > visible_count %}
+      <details>
+        <summary>Earlier milestones ({{ milestones.size | minus: visible_count }})</summary>
+        <ul class="milestones">
+          {% for item in milestones offset: visible_count %}
+            {% include milestone.html %}
+          {% endfor %}
+        </ul>
+      </details>
+      {% endif %}
       <details>
         <summary>Lab news</summary>
         <ul>

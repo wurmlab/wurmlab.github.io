@@ -751,6 +751,10 @@ ul.doi-badges li svg {
   border-top: 1px solid #ced8de;
 }
 
+.lab-home details + details {
+  margin-top: 12px;
+}
+
 .lab-home summary {
   font-weight: 700;
 }

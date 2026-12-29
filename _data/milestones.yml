@@ -1,0 +1,76 @@
+# Use the publication or announcement date. The homepage sorts entries by date.
+- date: '2026-12-12'
+  title: Innovate UK nominates Sensibee for the 2027 Earthshot Prize
+  url: https://sensibee.io/blog/earthshot-prize-nomination-december-2026
+
+- date: '2026-12-04'
+  title: Sensibee announces its European Bee Award
+  url: https://sensibee.io/blog/european-bee-award-2026
+
+- date: '2026-09-21'
+  title: ARIA introduces the first Accelerated Adaptation teams
+  url: https://engineeringecosystemresilience.org/updates/accelerated-adaptation-funded-projects/
+
+- date: '2026-07-22'
+  title: Bees, flies and butterflies respond differently to the same insecticides
+  url: https://doi.org/10.1016/j.isci.2026.116878
+
+- date: '2026-01-26'
+  title: A fourth Sensibee camera joins the monitoring network at King’s Cross
+  url: https://sensibee.io/blog/kings-cross-fourth-sensibee-deployment
+
+- date: '2025-08-11'
+  title: Yannick Wurm sets out the case for engineering ecosystem resilience at ARIA
+  url: https://aria.org.uk/doi-directory/opportunity-space-engineering-ecosystem-resilience
+
+- date: '2025-03-11'
+  title: Brief and prolonged pesticide exposure affect different genes in bumblebee brains
+  url: https://doi.org/10.1186/s12915-025-02169-z
+
+- date: '2024-08-25'
+  title: A look back at how SequenceServer evolved and what comes next
+  url: https://doi.org/10.7490/f1000research.1119831.1
+
+- date: '2023-12-20'
+  title: Honeybees following a waggle dance share some changes in brain gene activity with the dancer
+  url: https://doi.org/10.1098/rspb.2023.2274
+
+- date: '2023-01-17'
+  title: Insecticide targets vary across bee species, castes and life stages
+  url: https://doi.org/10.1111/mec.16811
+
+- date: '2022-03-11'
+  title: We trace how a social supergene spread between fire ant species
+  url: /publications/recurring-adaptive-introgression/
+
+- date: '2022-02-03'
+  title: Wild bumblebee genomes reveal signs of recent adaptation
+  url: /publications/wild-bee-adapts-to-environment-population-genomics/
+
+- date: '2020-03-04'
+  title: We propose using molecular medicine to assess pesticide risks to pollinators
+  url: /publications/improve-pollinator-health-with-high-dimensional-molecular-approaches/
+
+- date: '2019-08-14'
+  title: Anurag Priyam and colleagues publish the SequenceServer paper
+  url: /publications/SequenceServer-BLAST-analysis-server-for-unpublished-and-custom-data/
+
+- date: '2019-03-06'
+  title: Pesticides affect gene activity differently in bumblebee workers and queens
+  url: /publications/neonicotinoid-insecticides-change-gene-expression-in-caste-specific-manners/
+
+- date: '2018-08-29'
+  title: Bumblebees develop a preference for pesticide-treated food over time
+  url: /publications/bumblebees-avoid-then-become-attracted-to-neonicotinoid-insecticides/
+
+- date: '2016-01-18'
+  title: GeneValidator helps biologists spot errors in gene predictions
+  url: /publications/genevalidator-improving-gene-curation-efforts/
+
+- date: '2013-01-16'
+  title: Discovery of the fire ant social chromosome
+  url: /publications/y-like-social-chromosome-supergene-in-red-fire-ant/
+
+- date: '2011-01-31'
+  title: We publish the genome of the red fire ant
+  url: /publications/solenopsis-fire-ant-genome/
