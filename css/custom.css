@@ -662,3 +662,122 @@ ul.doi-badges li svg {
     word-break: break-all;
   }
 }
+
+/* Research homepage */
+.lab-home .navbar {
+  position: static;
+}
+
+.lab-home .navbar-nav {
+  width: 100%;
+  justify-content: space-between;
+}
+
+.lab-home .navbar-nav a.nav-link {
+  padding: 10px 0 !important;
+  text-decoration: none;
+}
+
+.lab-home .navbar-nav i {
+  display: none;
+}
+
+.lab-home main {
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.lab-home main p {
+  padding: 0;
+}
+
+.lab-home main a,
+.lab-home summary {
+  color: #075d89;
+  text-underline-offset: 3px;
+}
+
+.lab-home main a:hover,
+.lab-home summary:hover {
+  color: #003450;
+  text-decoration: underline;
+}
+
+.lab-intro {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6px 24px;
+  padding: 30px 0 24px;
+}
+
+.lab-intro h1 {
+  margin: 0;
+  padding: 0;
+  text-wrap: balance;
+  font-size: clamp(1.8rem, 3.4vw, 2.5rem);
+  font-weight: 700;
+}
+
+.lab-intro p {
+  margin: 0;
+}
+
+.lab-photos {
+  display: grid;
+  grid-template-columns: 55fr 45fr;
+  gap: 6px;
+  margin-bottom: 30px;
+}
+
+.lab-photos img {
+  width: 100%;
+  height: clamp(130px, 24vw, 280px);
+  object-fit: cover;
+}
+
+.lab-home h2 {
+  margin-bottom: 14px;
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.lab-home article + article,
+.lab-home section + section,
+.lab-links {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid #ced8de;
+}
+
+.lab-home summary {
+  font-weight: 700;
+}
+
+.lab-home details[open] summary {
+  margin-bottom: 12px;
+}
+
+.lab-home main li + li {
+  margin-top: 6px;
+}
+
+.milestones {
+  list-style: none;
+  padding: 0;
+}
+
+.milestones time {
+  display: block;
+  color: #506273;
+  font-size: 15px;
+}
+
+.lab-home .milestones li + li {
+  margin-top: 14px;
+}
+
+.lab-links {
+  margin-bottom: 24px;
+}
