@@ -1,38 +1,24 @@
 ---
 layout: page
-title: "News from our research"
-description: "News from our research"
+section_page: true
+title: News and milestones
+description: Discoveries, software and projects from Wurm Lab, followed by the full archive of lab news.
 ---
-<div class="row">
-  <section class="col-sm-9 col-md-9">
-    {% for post in site.categories.labnews offset: 0 limit: 10 %}
-    <h2 style="margin-top: 36px;">
-      <strong>
-        <a href="{{ site.url }}{{ post.url }}">
-          {{ post.title }}
-        </a>
-      </strong>
-    </h2>
-    <p class="published-date">
-      <i class="fa fa-calendar"></i> {{ post.date | date: "%B %e, %Y" }}
-      {% if post.tags.size > 0 %}
-      <i class="icon-tags"></i> Tags :{% for tag in post.tags %} <a href="{{ site.url }}/tags/{{ tag }}" rel="tooltip"
-        title="View posts tagged with &quot;{{ tag }}&quot;"><span class="label label-info">{{ tag }}</span></a> {% if
-      forloop.last != true %} {% endif %} {% endfor %}
-      {% endif %}
-    </p>
+<h1>News and milestones</h1>
+<p>Explore research discoveries, software and work beyond the lab, or <a href="#archive">browse the lab news archive</a>.</p>
+{% assign milestones = site.data.milestones | sort: "date" | reverse %}
+<ul class="milestones">
+  {% for item in milestones %}
+    {% include milestone.html %}
+  {% endfor %}
+</ul>
 
-    {{ post.content | markdownify }}
-
-    {% endfor %}
-  </section>
-  <aside class="col-sm-3 col-md-3 news">
-    <h3>All posts</h3>
-    {% for post in site.categories.labnews offset: 0 limit: 50 %}
-    <div>
-      <strong><a href="{{ site.url }}{{ post.url }}">{{ post.title }}</a></strong> ({{ post.date | date: "%Y/%m" }})
-      <hr style="margin: 5px 0;">
-    </div>
-    {% endfor %}
-  </aside>
-</div>
+<h2 id="archive">Lab news archive</h2>
+<ul class="milestones">
+  {% for post in site.categories.labnews %}
+    <li>
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%-d %B %Y" }}</time>
+      <a href="{{ post.url }}">{{ post.title }}</a>
+    </li>
+  {% endfor %}
+</ul>
