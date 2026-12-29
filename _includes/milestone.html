@@ -1,0 +1,4 @@
+<li>
+  <time datetime="{{ item.date }}">{{ item.date | date: "%-d %B %Y" }}</time>
+  <a href="{{ item.url | escape }}">{{ item.title | escape }}</a>
+</li>
