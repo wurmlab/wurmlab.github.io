@@ -1,9 +1,10 @@
 {% include head.html %}
 
-<body data-spy="scroll" data-target=".subnav" data-offset="50">
+<body{% if page.home %} class="lab-home"{% endif %} data-spy="scroll" data-target=".subnav" data-offset="50">
   {% include navigation.html %}
   <!-- Push down container due to fixed navbar -->
   <main class="container">
+    {% unless page.home %}
     <header class="jumbotron">
       <div class="container">
         <h1>
@@ -12,6 +13,7 @@
         </h1>
       </div> <!-- container -->
     </header> <!-- jumbotron -->
+    {% endunless %}
     {{ content }}
   </main><!-- container-->
   <hr />

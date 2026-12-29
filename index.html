@@ -1,236 +1,124 @@
 ---
 layout: page
-title: Social insect research lab - using innovative genomics and video technologies to improve understanding of ant evolution and pollinator health
-description: Social insect research lab - using innovative genomics and video technologies to improve understanding of ant evolution and pollinator health
+home: true
+title: Wurm Lab | Ants, bees, genomes and evolution
+description: We study how genes shape insect societies, develop new ways to measure pollinator health and build software for biologists.
 comments: false
 ---
-<div class="row">
+<header class="lab-intro">
+  <h1>Ants, bees, genomes &amp; evolution</h1>
+  <p>Wurm Lab at Queen Mary University of London</p>
+</header>
+<div class="lab-photos">
+  <img src="/img/frontpage/bumblebee-orign.jpg" alt="Bumblebee foraging on a purple flower">
+  <img src="/img/frontpage/fireants-ongenome480w.jpg" alt="Fire ants on the printed DNA sequence of their social chromosome">
+</div>
 
-<section class="column col-sm-7">
-<article id="section1" class="row">
-    <h2>Genomic bases of sociality in insects</h2>
-    <div class="col-lg-7">
-      <p>Theory can explain benefits and costs of social evolution, but we are only beginning to understand
-        its molecular bases.</p>
-      <p>We examine the interplay between social evolution and genome evolution.
-        As part of this, we identify genes and mechanisms involved in the evolution of insect societies. </p>
-        <p>Our findings have general impacts on understanding how new phenotypes evolve.</p>
-      <button id="section1-more-btn" onclick="$('#section1-extra').show();$('#section1-more-btn').hide();"
-        class="btn btn-sm">Read More</button>
-    </div>
-    <div class="col-md-5 d-none d-lg-block">
-      <!-- desktop image -->
-      <img src="{{ site.url }}/img/frontpage/fireants-ongenome480w.jpg"  width="480" height="265" class="img-rounded img-fluid"
-        alt="fire ants on the genomic sequence of their social chromosome">
-    </div>
-    <div id="section1-extra" class="col-sm-12" style="display:none;">
-      <p>We use the 15,000 species of ants as a set of
-        model systems to address questions about major transitions, the genetics of behavior, the genomic constraints modulating
-        social evolution, and the molecular mechanisms responsible for differences between castes. We combine
-        animal experiments and laboratory work with population genomics, molecular evolution, and comparative transcriptomics.
-        </p>
-      <p>For example:</p>
-      <ul>
-        <li>We discovered that alternate variants of a supergene carried by a pair of &#8220;social chromosomes&#8221; determine whether
-          fire ant colonies include one or multiple queens (Nature 2013).</li>
-        <li>We discovered the degenerative expansion of the Sb fire ant supergene variant: it carries almost 2x as much DNA as the SB variant (MBE 2019). This represents a rarely seen early stage of supergene evolution.</li>
-        <li>We disentangled adaptive and neutral forces affecting gene expression in the supergene (eLife 2020). Some genes are socially antagonistic, while others have dosage compensation for the degeneration due to recombination suppression.</li>
-        <li>We revealed the introgression of the fire ant social supergene across species boundaries (Nature Communications 2022).</li>
-        <li>We found high divergence between supergene variants, and strikingly different patterns of genetic diversity (<a href="https://onlinelibrary.wiley.com/doi/10.1111/mec.14054/abstract">Molecular Ecology
-              2017</a> and <a href="https://dx.doi.org/10.1002/evl3.22">Evolution Letters 2017</a>).</li>
-        <li>We discovered that another social supergene convergently evolved in a second lineage of ants (Current Biology 2014).</li>
-        <li>We reviewed recent research on ants (<a
-            href="https://doi.org/10.1016/j.cois.2017.12.001">Current Opinion in Insect Science 2018</a>).</li>
-        <li>We sequenced and analyzed the genome of the invasive red fire ant <em>Solenopsis invicta</em> (<a
-            href="https://dx.doi.org/10.1073/pnas.1009690108">PNAS 2011</a>).</li>
-        <li>We described the gene expression changes that occur in a virgin queen when she has the opportunity to
-          replace her mother (<a href="https://dx.doi.org/10.1111/j.1365-294X.2010.04561.x">Molecular Ecology
-            2010</a>).</li>
-        <li>We examined selective regime (positive vs. neutral selection) and fate of duplicated genes (conserved vs.
-          subfunctionalized vs. neofunctionalization) for gene families including <a
-            href="https://rspb.royalsocietypublishing.org/content/280/1758/20122968">sex-determination loci
-            (tranfsormer/feminiser)</a>, <a
-            href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0045715">clock genes</a>, <a
-            href="https://www.nature.com/hdy/journal/v110/n6/full/hdy2012122a.html">chemosensory proteins (CSPs)</a>, <a
-            href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0016289">olfactory binding proteins
-            (OBPs)</a>, <a href="https://dx.doi.org/10.1073/pnas.1009690108">olfactory receptors</a> and <a
-            href="https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1003730">vitellogenin genes</a>.
-        </li>
-      </ul>
-      <button id="section1-less-btn" onclick="$('#section1-extra').hide();$('#section1-more-btn').show();"
-        class="btn btn-sm">Read Less</button>
-    </div>
-    <div class="col-md-12 d-lg-none">
-      <!-- mobile image -->
-      <img src="{{ site.url }}/img/frontpage/fireants-ongenome480w.jpg"  width="480" height="265" class="img-rounded mx-auto d-block img-fluid"
-        alt="fire ants on the genomic sequence of their social chromosome">
-    </div>
-  </article>
-  <hr>
-  <article id="section2" class="row">
-    <h2>Empowering genomic data scientists</h2>
-    <div class="col-lg-7">
-      <p>The dramatic drop in the cost of DNA sequencing means that anyone can sequence anything - and lots
-        of it. This creates exciting opportunities but also new challenges: how should we reliably and effectively handle, analyze and visualize large datasets?</p>
-      <p>We develop innovative tools and approaches to facilitate modern biological work on species across the tree of life. We pay special attention to visualization and user experience.</p>
-      <button id="section2-more-btn" onclick="$('#section2-extra').show();$('#section2-more-btn').hide();"
-        class="btn btn-sm">Read More</button>
-    </div>
-    <div class="col-md-5 d-none d-lg-block">
-      <!-- desktop image -->
-      <img src="{{ site.url }}/img/frontpage/analyze-final.gif" width="440" height="240" class="img-rounded img-fluid"
-        alt="how tools should be">
-    </div>
-    <div id="section2-extra" class="col-sm-12" style="display:none;">
-      <ul>
-        <li><strong>Genome Assembly.</strong> How do you know which genome assembly software or parameter works best for your species? Our <a href="https://doi.org/10.1101/2021.05.28.446135">CompareGenomeQualities</a> software can help. </li>
-        <li><strong>Comparative Genomics.</strong> Our <a href="https://www.sequenceserver.com/">SequenceServer</a> BLAST interface is used by thousands daily and is cited weekly. It enables researchers to:
-          <ul>
-            <li>run BLAST on private unpublished datasets;</li>
-            <li>access an intuitive graphical user interface that provides helpful visualization for interpreting genomic comparisons;</li>
-            <li>run BLAST against Uniprot or NR without having to wait in NCBI's queue;</li>
-            <li>help labs or communities share a BLAST server.</li>
-          </ul>
-        </li>
-        <li><strong>Genome Evolution.</strong> We created a framework for simulating genome evolution of the ~15% of animal species with haplo-diploid sex determination systems (Pracana et al 2022).</li>
-        <li><strong>Gene Prediction.</strong> Correctly identifying genes in a genome sequence remains challenging. This is a huge problem for multi-species multi-gene analyses on emerging model organisms (trash
-          in trash out).
-          <ul>
-            <li><a href="/tools/genevalidator/">GeneValidator</a> identifies problems with gene predictions. Use it to prioritize curation or to choose the best geneset.</li>
-            <li>How can you transfer high quality gene predictions from an old genome assembly to a newer one? Our <a href="https://github.com/wurmlab/flo">flo GFF transfer tool</a> helps with that.</li>
-          </ul>
-        </li>
+<div class="row gy-4">
+  <div class="col-lg-7 pe-lg-5">
+    <article id="section3">
+      <h2>How can you tell if bees are healthy?</h2>
+      <p>A bee can survive exposure to a pesticide and still struggle to find food.
+        We borrowed techniques from <a href="/publications/improve-pollinator-health-with-high-dimensional-molecular-approaches/">molecular medicine</a>
+        to pick up signs of harm that counting dead bees would miss.</p>
+      <p>We measured the activity of around 12,000 genes in bumblebees.
+        Two insecticides that target the same receptor had different effects.
+        Even within a colony, <a href="/publications/neonicotinoid-insecticides-change-gene-expression-in-caste-specific-manners/">workers responded more strongly than queens</a>.</p>
+      <p>Video revealed another surprise. Bumblebees initially avoided food containing a pesticide,
+        then <a href="/publications/bumblebees-avoid-then-become-attracted-to-neonicotinoid-insecticides/">developed a preference for it</a> over several days.</p>
+      <p>In the field, <a href="https://sensibee.io/insect-biodiversity-research">Sensibee</a> helps assess the health of whole pollinator communities.
+        Its cameras record which insects visit a site and how often, revealing changes in activity and diversity across seasons.</p>
+      <details>
+        <summary>More on bee health, adaptation and behaviour</summary>
+        <p>We tracked how <a href="/publications/complex-effects-of-insecticide-exposure-on-bees-in-the-field/">exposure affected foraging and colony growth in the field</a>.
+          Across Great Britain, we also compared wild bumblebee genomes and found
+          <a href="/publications/wild-bee-adapts-to-environment-population-genomics/">signs of recent adaptation</a>
+          in genes involved in wing development and the nervous system.</p>
+        <p>With colleagues, Alicja Witwicka and Federico López-Osorio showed how
+          <a href="https://doi.org/10.1111/mec.16811">the molecular targets of insecticides vary</a>
+          between species, castes and life stages (2023). This helps explain why a single test species may be a poor guide to risk for other bees.</p>
+        <p>How does a honeybee learn where to find food from another bee’s dance?
+          We found that some of the <a href="https://doi.org/10.1098/rspb.2023.2274">changes in gene activity in a dancer’s brain also occurred in bees watching the dance</a>,
+          even when they had never visited the site.</p>
+      </details>
+    </article>
+
+    <article id="section1">
+      <h2>Why do some ant colonies have many queens?</h2>
+      <p>Some fire ant colonies accept a single queen. Others accept dozens.
+        We helped discover a <a href="https://doi.org/10.1038/nature11832">social chromosome</a> that determines which kind of colony forms.</p>
+      <p>In 2022, Eckart Stolle, Rodrigo Pracana and colleagues showed that the genetic variant
+        associated with multiple queens <a href="/publications/recurring-adaptive-introgression/">spread from one fire ant species to others</a>.</p>
+      <details>
+        <summary>More discoveries in ant evolution</summary>
+        <ul>
+          <li>One version of the fire ant supergene grew to almost twice the size of the other (2019).
+            We also found <a href="https://doi.org/10.7554/eLife.55862">differences in how the two versions express their genes</a> (2020).</li>
+          <li>We compared <a href="https://doi.org/10.1111/mec.14054">genetic diversity</a> and
+            <a href="https://doi.org/10.1002/evl3.22">odour-binding proteins</a> between the two variants (2017).</li>
+          <li>We found that a second lineage of ants independently evolved a social supergene (2014).</li>
+          <li>We sequenced the <a href="https://doi.org/10.1073/pnas.1009690108">red fire ant genome</a> (2011)
+            and studied how <a href="https://doi.org/10.1111/j.1365-294X.2010.04561.x">gene activity changes when a young queen has the opportunity to replace her mother</a> (2010).</li>
         </ul>
-      <button id="section2-less-btn" onclick="$('#section2-extra').hide();$('#section2-more-btn').show();"
-        class="btn btn-sm">Read Less</button>
-    </div>
-    <div class="col-md-12 d-lg-none">
-      <!-- mobile image -->
-      <img src="{{ site.url }}/img/frontpage/analyze-final.gif" width="440" height="240" class="img-rounded mx-auto d-block img-fluid"
-        alt="how tools should be">
-    </div>
-  </article>
-  <hr>
-  <article id="section3" class="row">
-    <h2>Protecting pollinators, biodiversity and crops</h2>
-    <div class="col-lg-7">
-      <p>Wild pollinators including bumblebees, solitary bees, butterflies, wasps, moths, and beetles are essential
-        for ecosystem stability and food production. Their worldwide declines are thus worrying.</p>
-        <p>
-        A key challenge is our lack of tools for measuring pollinator health: we know whether an individual is dead, but when an insect is alive,
-        one cannot tell whether it is unwell. We are <strong>developing high-resolution tools</strong> to improve our ability to measure pollinator health.</p>
+      </details>
+    </article>
 
-      <button id="section3-more-btn" onclick="$('#section3-extra').show();$('#section3-more-btn').hide();"
-        class="btn btn-sm">Read More</button>
-    </div>
-    <div class="col-md-5 d-none d-lg-block">
-      <!-- desktop image -->
-      <img src="{{ site.url }}/img/frontpage/bumblebee-240.jpg" width="360" height="240" class="img-rounded img-fluid"
-        alt="bumblebee on flower">
-    </div>
-    <div id="section3-extra" class="col-sm-12" style="display:none;">
-      <p>We aim to improve pollinator health to protect biodiversity and agriculture. For this, we take inspiration from biomedical approaches for
-        understanding cancer biology and personalized medicine. In particular, we use high-resolution molecular tools
-        including population genomics and gene expression analyses to
-        understand how pollinators are affected by changing environments (e.g., pesticide exposure, habitat loss,
-        changing climates) and their ability to cope with such changes. We aim to give regulators the tools they need to better evaluate the potential impacts of insecticides, and to establish manners of monitoring pollinator health.</p>
-      <p>Separately from our academic research, <a href="https://sensibee.io">Sensibee</a> is putting automated pollinator monitoring into practice in the field.</p>
-      <ul>
-        <li>We have outlined a vision of how molecular approaches can help to better evaluate the impacts of pesticides on beneficial pollinators (<a href="https://www.sciencedirect.com/science/article/pii/S016953471930357X">Trends in Ecology &amp; Evolution 2020</a>)</li>
-        <li>We found that two insecticides targeting the same receptor disrupt organismal function in very different manners (<a href="http://dx.doi.org/10.1111/mec.15047">Molecular Ecology 2019</a>).</li>
-        <li>We find that bumblebee queens and workers are affected differently by the same insecticide (<a href="http://dx.doi.org/10.1111/mec.15047">Molecular Ecology 2019</a>). </li>
-        <li>We are quantifying the effects of pesticide exposure on gene expression in various bee species.</li>
-        <li>By surveying populations of wild <em>Bombus terrestris</em> bumblebees, we have detected the genetic changes that have helped them respond to recent environmental pressures (<a href="http://dx.doi.org/10.1093/molbev/msab366">MBE 2022)</a>.</li>
-        <li>We have contributed to several experiments examining the impact of pesticides on field colonies.</li>
+    <article id="section2">
+      <h2>Tools for working with genomes</h2>
+      <p>How do you know which genome assembly to trust? We built
+        <a href="https://doi.org/10.1101/2021.05.28.446135">CompareGenomeQualities</a> to compare assemblies,
+        <a href="/tools/genevalidator/">GeneValidator</a> to flag questionable gene predictions and
+        <a href="https://github.com/wurmlab/flo">flo</a> to transfer annotations between assemblies.</p>
+      <p>We also built <a href="https://doi.org/10.1093/gbe/evac062">simulations of genome evolution</a> for species such as ants and bees, where males usually have one set of chromosomes and females have two.</p>
+      <p><a href="/tools/">All tools</a> &nbsp;·&nbsp; <a href="/publications/">All publications</a></p>
+    </article>
+  </div>
+
+  <aside class="col-lg-5">
+    <section>
+      <h2>Beyond the lab</h2>
+      <p>Yannick Wurm founded <strong><a href="https://sensibee.io/">Sensibee</a></strong> to monitor pollinators without harming them.
+        Its solar-powered cameras have taken more than 100 million photographs on farms, in cities and on nature reserves.</p>
+      <p><strong><a href="https://engineeringecosystemresilience.org/">Engineering Ecosystem Resilience</a></strong>
+        at ARIA asks how we can help ecosystems withstand change. Yannick leads its
+        <a href="https://aria.org.uk/opportunity-spaces/resilient-climate-and-ecosystems/accelerated-adaptation">Accelerated Adaptation programme</a>,
+        with up to £54 million to explore how wild species could adapt faster.</p>
+      <p><strong><a href="https://sequenceserver.com/">SequenceServer</a></strong> lets biologists search their own DNA and protein data with BLAST.
+        Anurag Priyam led development in the lab. Researchers at hundreds of organisations now use it.</p>
+    </section>
+
+    <section>
+      <h2>Milestones</h2>
+      <ul class="milestones">
+        <li><time datetime="2026-12-04">4 December 2026</time>
+          <a href="https://sensibee.io/blog/european-bee-award-2026">Sensibee announces its European Bee Award</a></li>
+        <li><time datetime="2026-09-21">21 September 2026</time>
+          <a href="https://engineeringecosystemresilience.org/updates/accelerated-adaptation-funded-projects/">ARIA introduces the first Accelerated Adaptation teams</a></li>
+        <li><time datetime="2022-02-03">3 February 2022</time>
+          <a href="/publications/wild-bee-adapts-to-environment-population-genomics/">Wild bumblebee genomes reveal signs of recent adaptation</a></li>
+        <li><time datetime="2019">2019</time>
+          <a href="https://doi.org/10.1093/molbev/msz185">The team publishes the SequenceServer paper</a></li>
+        <li><time datetime="2013">2013</time>
+          <a href="https://doi.org/10.1038/nature11832">Discovery of the fire ant social chromosome</a></li>
       </ul>
-      <button id="section3-less-btn" onclick="$('#section3-extra').hide();$('#section3-more-btn').show();"
-        class="btn btn-sm">Read Less</button>
-    </div>
-    <div class="col-md-12 d-lg-none">
-      <!-- mobile image -->
-      <img src="{{ site.url }}/img/frontpage/bumblebee-240.jpg" width="360" height="240" class="img-rounded mx-auto d-block img-fluid"
-        alt="how tools should be">
-    </div>
-  </article>
+      <details>
+        <summary>Lab news</summary>
+        <ul>
+          {% for post in site.categories.labnews offset: 0 limit: 3 %}
+          <li><a href="{{ site.url }}{{ post.url }}">{{ post.title }}</a> ({{ post.date | date: "%B %e, %Y" }})</li>
+          {% endfor %}
+        </ul>
+        <a href="/news/">News archive</a>
+      </details>
+    </section>
+  </aside>
+</div>
+
+<section class="lab-links">
+  <p><a href="/team/">Team and alumni</a> · <a href="/postdoc_phd_positions/">Joining the lab</a> ·
+    <a rel="me" href="https://ecoevo.social/@yannick">Mastodon</a> ·
+    <a rel="me" href="https://bsky.app/profile/yannickwurm.bsky.social">Bluesky</a> ·
+    <a rel="me" href="https://x.com/yannick__">Twitter</a></p>
+  <p>We are grateful for support from our funders.</p>
+  <img class="img-fluid" src="/img/logos/allstuck-bw.png" alt="Funding bodies" width="2004" height="124">
 </section>
-<aside class="column col-sm-5 col-md-5">
-  <h3><strong><a href="/postdoc_phd_positions">Open Postdoc &amp; PhD positions</a></strong></h3>
-  <h3><strong><a href="/news">Latest news</a></strong></h3>
-  <ul style="list-style-type: none; padding-left: 5px; border-bottom: 1px solid #eee">
-    {% for post in site.categories.labnews offset: 0 limit: 3 %}
-    <li style="line-height:120%; margin-bottom: 5pt">
-      <strong><a href="{{ site.url }}{{ post.url }}">{{ post.title }}</a></strong> ({{ post.date | date: "%B %e, %Y" }})
-    </li>
-    {% endfor %}
-  </ul>
-  <h3><strong><a href="/publications">Recent publications</a></strong></h3>
-  <ul style="list-style-type: none; padding-left: 5px; border-bottom: 1px solid #eee;  line-height:120% ">
-    <li style="margin-bottom: 5pt">
-      <a href="https://doi.org/10.1098/rspb.2023.2274">
-      <strong>Transcriptomic responses to location learning by honeybee dancers are partly mirrored in the brains of dance-followers</strong>
-      </a> 
-      Manfredini et al. Proceedings of the Royal Society B (2023)
-    </li>
-    <li style="margin-bottom: 5pt">
-      <a href="https://doi.org/10.1016/j.tig.2023.01.005">
-      <strong>How genomics can help biodiversity conservation</strong>
-      </a> 
-      Theissinger et al. Trend in Genetics (2023)
-    </li>
-    <li style="margin-bottom: 5pt">
-      <a href="https://dx.doi.org/10.1111/mec.16811">
-      <strong>Expression of subunits of an insecticide target receptor varies across tissues, life stages, castes, and species of social bees</strong>
-      </a> 
-      Witwicka et al. Molecular Ecology (2023)
-    </li>
-    <li style="margin-bottom: 5pt">
-      <a href="https://dx.doi.org/10.1093/gbe/evac062">
-      <strong>Individual-based modeling of genome evolution in haplodiploid organisms</strong>
-      </a> 
-      Pracana et al. Genome Biology and Evolution (2022)
-    </li>
-    <li style="margin-bottom:5pt">
-      <a href="https://doi.org/10.1038/s41467-022-28806-7">
-        <b>Recurring adaptive introgression of a supergene variant that determines social organization</b>
-      </a>
-      Stolle, Pracana et al. Nature Communications (2022)
-    </li>
-<li style="margin-bottom:5pt">
-      <a href="https://doi.org/10.1111/mec.16284">
-        <b>Larger, more connected societies of ants have a higher prevalence of viruses</b>
-      </a>
-      Brahma et al. Molecular Ecology (2022)
-    </li>
-<li style="margin-bottom:5pt">
-      <a href="https://dx.doi.org/10.7554/eLife.55862">
-        <b>Genomic architecture and evolutionary antagonism drive allelic expression bias in the social supergene of red
-          fire ants</b>
-      </a>
-      Martinez-Ruiz et al. eLife (2020)
-    </li>
-    <li style="margin-bottom:5pt">
-      <a href="https://dx.doi.org/10.1016/j.cub.2020.09.023">
-        <b>The legacy of endosymbiosis in ants</b>
-      </a>
-      Jackson et al. Current Biology (2020)
-    </li>
-  </ul>
-  <div>
-    <a rel="me" href="https://ecoevo.social/@yannick">Mastodon</a>
-    <a rel="me" href="https://bsky.app/profile/yannickwurm.bsky.social">Bluesky</a>
-    <a rel="me" href="https://x.com/yannick__">Twitter</a>
-  </div>
-</aside>
-</div>
-<hr>
-<div class="row">
-  <div class="col-sm-12 col-md-12">
-    <p>We are grateful for support from our funders:</p>
-    <img class="img-fluid" src="{{ site.url }}/img/logos/allstuck-bw.png" alt="funding bodies"
-    width="1117" height="25" style="max-height: 200px;">
-  </div>
-</div>
-<!--  LocalWords:  visualisation SequenceServer genomes genome curation html Sk
-    -->
-<!--  LocalWords:  genomics
-    -->
