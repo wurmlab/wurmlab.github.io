@@ -1021,6 +1021,13 @@ papers:
       : 'No matches. Try a shorter search or a different publication type.';
   }
 
+  for (const figure of document.querySelectorAll('.paper-list .img-publication')) {
+    figure.addEventListener('pointerenter', () => {
+      figure.style.setProperty('--figure-top', figure.getBoundingClientRect().top + 'px');
+    });
+    figure.addEventListener('pointerleave', () => figure.style.removeProperty('--figure-top'));
+  }
+
   query.addEventListener('input', filterPapers);
   category.addEventListener('change', filterPapers);
   document.getElementById('paper-filters').hidden = false;

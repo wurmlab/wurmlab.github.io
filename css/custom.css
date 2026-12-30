@@ -919,9 +919,13 @@ ul.doi-badges li svg {
 @media (hover: hover) {
   .paper-list .img-publication:hover {
     width: min(80%, 650px);
+    /* Move the enlarged figure up only as far as needed to fit the window. */
+    transform: translateY(min(0px, calc(100vh - var(--figure-top, 0px) - 100% - 8px)));
   }
 
   .paper-list .img-publication:hover img {
-    max-height: none;
+    display: block;
+    background: white;
+    max-height: calc(100vh - 16px);
   }
 }
