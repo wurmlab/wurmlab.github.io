@@ -945,49 +945,52 @@ papers:
   tag: 'primary research'
   abstract: "During the last years the requirements on modern cell culture have rapidly increased, comprising quality control, global administration and global availability of cell lines. To meet these demands we developed CryoStock as a new software tool for cell culture management. This application combines a database for the storage of stocks and a LIMS for tracking all tasks during handling and transfer of cell lines. The data collected during the cell culture process can be used to follow parent/child relationships and to generate user friendly queries and reports. CryoStock will put another layer of quality on our cell culture handling to increase reproducibility and outcome of cell-based assays and to accelerate the knowledge transfer among Aventis' scientists."
 ---
-<h1>Publications</h1>
-<p>Browse papers from the lab or visit <a href="https://scholar.google.co.uk/citations?user=k6y0EGsAAAAJ">Yannick Wurm’s Google Scholar profile</a>.
-  <a href="/tools/">Find research software</a>.</p>
+<div class="paper-header">
+  <h1>Publications</h1>
+  <div>
+    <a class="me-2" href="https://scholar.google.co.uk/citations?user=k6y0EGsAAAAJ">Google Scholar</a>
+    <a href="/tools/">Software tools</a>
+  </div>
+</div>
+<p class="small mb-2"><b>Wurm Lab authors</b> · *&nbsp;Joint first authors · °&nbsp;Corresponding authors</p>
 
 <div id="paper-filters" hidden>
-  <div class="row g-3">
-    <div class="col-md-8">
-      <label for="paper-query">Search by title, author, journal or year</label>
-      <input type="search" class="form-control" id="paper-query">
-    </div>
-    <div class="col-md-4">
-      <label for="paper-type">Publication type</label>
-      <select class="form-select" id="paper-type">
-        <option value="">All publications</option>
-        <option value="primary research">Primary research</option>
-        <option value="review">Reviews</option>
-      </select>
-    </div>
-  </div>
-  <p class="mt-2" role="status" id="paper-count"></p>
+  <label class="visually-hidden" for="paper-query">Search by title, author, journal or year</label>
+  <input type="search" class="form-control form-control-sm" id="paper-query" placeholder="Search by title, author, journal or year">
+  <label class="visually-hidden" for="paper-type">Publication type</label>
+  <select class="form-select form-select-sm" id="paper-type">
+    <option value="">All publications</option>
+    <option value="primary research">Primary research</option>
+    <option value="review">Reviews</option>
+  </select>
+  <span role="status" id="paper-count"></span>
 </div>
 
-<p><b>Bold</b> indicates lab authors. An asterisk (*) marks joint first authors and a circle (°) marks corresponding authors.</p>
 <ol class="paper-list" reversed>
   {% for paper in page.papers %}
     {% assign link = paper.internal_page | default: paper.url %}
     {% if paper.doi and link == nil %}
       {% assign link = paper.doi | prepend: 'https://doi.org/' %}
     {% endif %}
-    <li value="{{ forloop.rindex }}" data-tag="{{ paper.tag }}"{% if paper.highlight %} class="featured-paper"{% endif %}>
+    <li value="{{ forloop.rindex }}" data-tag="{{ paper.tag }}"{% if paper.highlight %} class="featured-paper"{% endif %}
+        {% if paper.img %}style="--figure-width: min(25%, {{ paper.img_width }}px)"{% endif %}>
       {% if paper.img %}
-        <a href="{{ paper.img }}"><img src="{{ paper.img }}" alt="Enlarge figure for {{ paper.title | strip_html | escape }}" loading="lazy"></a>
+        <a class="img-publication" href="{{ paper.img }}"><img src="{{ paper.img }}" alt="Enlarge figure for {{ paper.title | strip_html | escape }}" loading="lazy"></a>
       {% endif %}
-      <div class="citation">
-        <strong>{% if link %}<a href="{{ link }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</strong>
-        <div>{{ paper.authors | join: ', ' }}</div>
-        <div>{{ paper.journal }}</div>
-      </div>
-      {% if paper.doi and paper.internal_page %}<a href="https://doi.org/{{ paper.doi }}">DOI</a>{% endif %}
-      {% if paper.software %}<a href="{{ paper.software }}">Software</a>{% endif %}
-      {% if paper.pdf %}<a href="{{ paper.pdf }}">PDF</a>{% endif %}
-      {% if paper.supplementary_pdf %}<a href="{{ paper.supplementary_pdf }}">Supplementary material</a>{% endif %}
-      {% if paper.press_release %}<a href="{{ paper.press_release }}">Press release</a>{% endif %}
+      <strong class="citation">{% if link %}<a href="{{ link }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</strong>
+      {% if paper.doi and paper.internal_page %}<a href="https://doi.org/{{ paper.doi }}">[DOI]</a>{% endif %}
+      {% if paper.software %}<a href="{{ paper.software }}">[Website]</a>{% endif %}
+      {% if paper.pdf %}<a href="{{ paper.pdf }}">[PDF]</a>{% endif %}
+      {% if paper.supplementary_pdf %}<a href="{{ paper.supplementary_pdf }}">[Supplementary]</a>{% endif %}
+      {% if paper.press_release %}<a href="{{ paper.press_release }}">[Press release]</a>{% endif %}
+      {% if paper.abstract or paper.summary %}
+        <details>
+          <summary>[{% if paper.abstract %}Abstract{% else %}Summary{% endif %}]</summary>
+          <p>{{ paper.abstract | default: paper.summary }}</p>
+        </details>
+      {% endif %}
+      <div class="citation">{{ paper.authors | join: ', ' }}</div>
+      <span class="citation">{{ paper.journal }}</span>
       {% if paper.doi %}
         <ul class="doi-badges mb-0">
           <li data-badge-type="2" data-doi="{{ paper.doi }}" data-hide-no-mentions="true" data-hide-less-than="20"
@@ -995,12 +998,6 @@ papers:
           <li class="__dimensions_badge_embed__" data-doi="{{ paper.doi }}" data-hide-zero-citations="true"
             data-legend="hover-bottom" data-style="small_rectangle"></li>
         </ul>
-      {% endif %}
-      {% if paper.abstract or paper.summary %}
-        <details>
-          <summary>{% if paper.abstract %}Abstract{% else %}Summary{% endif %}</summary>
-          <p>{{ paper.abstract | default: paper.summary }}</p>
-        </details>
       {% endif %}
     </li>
   {% endfor %}
@@ -1014,7 +1011,7 @@ papers:
     const terms = query.value.toLowerCase().trim().split(/\s+/);
     let count = 0;
     for (const paper of papers) {
-      const citation = paper.querySelector('.citation').textContent.toLowerCase();
+      const citation = Array.from(paper.querySelectorAll('.citation'), el => el.textContent).join(' ').toLowerCase();
       paper.hidden = (category.value && category.value !== paper.dataset.tag)
         || !terms.every(term => citation.includes(term));
       if (!paper.hidden) count++;
