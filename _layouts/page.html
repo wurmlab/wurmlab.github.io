@@ -1,10 +1,10 @@
 {% include head.html %}
 
-<body{% if page.home %} class="lab-home"{% endif %} data-spy="scroll" data-target=".subnav" data-offset="50">
+<body{% if page.home %} class="lab-home"{% elsif page.section_page %} class="lab-section"{% endif %} data-spy="scroll" data-target=".subnav" data-offset="50">
   {% include navigation.html %}
   <!-- Push down container due to fixed navbar -->
   <main class="container">
-    {% unless page.home %}
+    {% unless page.home or page.section_page %}
     <header class="jumbotron">
       <div class="container">
         <h1>

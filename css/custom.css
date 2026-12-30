@@ -663,42 +663,42 @@ ul.doi-badges li svg {
   }
 }
 
-/* Research homepage */
-.lab-home .navbar {
+/* Homepage and main sections */
+:is(.lab-home, .lab-section) .navbar {
   position: static;
 }
 
-.lab-home .navbar-nav {
+:is(.lab-home, .lab-section) .navbar-nav {
   width: 100%;
   justify-content: space-between;
 }
 
-.lab-home .navbar-nav a.nav-link {
+:is(.lab-home, .lab-section) .navbar-nav a.nav-link {
   padding: 10px 0 !important;
   text-decoration: none;
 }
 
-.lab-home .navbar-nav i {
+:is(.lab-home, .lab-section) .navbar-nav i {
   display: none;
 }
 
-.lab-home main {
+:is(.lab-home, .lab-section) main {
   font-size: 17px;
   line-height: 1.5;
 }
 
-.lab-home main p {
+:is(.lab-home, .lab-section) main p {
   padding: 0;
 }
 
-.lab-home main a,
-.lab-home summary {
+:is(.lab-home, .lab-section) main a,
+:is(.lab-home, .lab-section) summary {
   color: #075d89;
   text-underline-offset: 3px;
 }
 
-.lab-home main a:hover,
-.lab-home summary:hover {
+:is(.lab-home, .lab-section) main a:hover,
+:is(.lab-home, .lab-section) summary:hover {
   color: #003450;
   text-decoration: underline;
 }
@@ -737,7 +737,7 @@ ul.doi-badges li svg {
   object-fit: cover;
 }
 
-.lab-home h2 {
+:is(.lab-home, .lab-section) h2 {
   margin-bottom: 14px;
   font-size: 1.55rem;
   font-weight: 700;
@@ -751,19 +751,19 @@ ul.doi-badges li svg {
   border-top: 1px solid #ced8de;
 }
 
-.lab-home details + details {
+:is(.lab-home, .lab-section) details + details {
   margin-top: 12px;
 }
 
-.lab-home summary {
+:is(.lab-home, .lab-section) summary {
   font-weight: 700;
 }
 
-.lab-home details[open] summary {
+:is(.lab-home, .lab-section) details[open] summary {
   margin-bottom: 12px;
 }
 
-.lab-home main li + li {
+:is(.lab-home, .lab-section) main li + li {
   margin-top: 6px;
 }
 
@@ -778,10 +778,90 @@ ul.doi-badges li svg {
   font-size: 15px;
 }
 
-.lab-home .milestones li + li {
+:is(.lab-home, .lab-section) .milestones li + li {
   margin-top: 14px;
 }
 
 .lab-links {
   margin-bottom: 24px;
+}
+
+.lab-section main {
+  margin-top: 30px;
+  margin-bottom: 36px;
+  overflow-wrap: anywhere;
+}
+
+.lab-section main h1 {
+  margin-bottom: 24px;
+  padding: 0;
+  font-size: clamp(1.8rem, 3.4vw, 2.5rem);
+  font-weight: 700;
+}
+
+.lab-section main h2 {
+  margin-top: 28px;
+}
+
+.lab-section main h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.lab-section main > p,
+.lab-section main > ul:not(.milestones) {
+  max-width: 76ch;
+}
+
+.lab-section .navbar-brand {
+  margin-right: 36px;
+  font-weight: 700;
+}
+
+.lab-section .navbar-nav a.nav-link[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.lab-section .milestones li {
+  display: grid;
+  grid-template-columns: 10rem 1fr;
+  gap: 0 16px;
+  align-items: baseline;
+}
+
+@media (max-width: 575px) {
+  .lab-section .milestones li {
+    display: block;
+  }
+}
+
+.paper-list > li {
+  border-top: 1px solid #ced8de;
+  padding: 14px 10px;
+  clear: both;
+}
+
+.paper-list > li::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.paper-list .featured-paper {
+  background: #f3f6f8;
+}
+
+.paper-list > li > a {
+  margin-right: 10px;
+}
+
+.paper-list img {
+  float: right;
+  width: min(25%, 150px);
+  margin-left: 12px;
+}
+
+.paper-list details {
+  margin-top: 6px;
 }

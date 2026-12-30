@@ -1,25 +1,40 @@
 ---
 layout: page
-title: "Non-academic impact"
-description: "Turning research and technical expertise into tools, programmes and services with impact beyond academia"
+section_page: true
+title: Beyond the lab
+description: Field monitoring with Sensibee, ecosystem resilience at ARIA, genomic analysis with SequenceServer and consulting with Wurm Lab.
 ---
 
-# Non-academic impact
+# Beyond the lab
+{: #non-academic-impact}
 
-We turn research and technical expertise into practical tools, programmes and services that benefit biodiversity, biotechnology and society.
+<figure class="float-lg-end col-lg-4 ms-lg-4 mb-3">
+  <img src="/img/news/bumblebee-colony-640.jpg" class="img-fluid" width="640" height="410"
+    alt="Bumblebees tending their colony">
+  <figcaption class="mt-2">Bumblebees in the lab. Photograph by T. J. Colgan.</figcaption>
+</figure>
+
+Sometimes, a publication isn't the best way to make broad impact.
 
 ## Sensibee
 
-[Sensibee](https://sensibee.io) is putting automated pollinator monitoring into practice in the field. Rather than an academic prototype, it is a professional, highly reliable product designed for sustained real-world deployment. Its technology makes it possible to observe pollinator activity continuously and at scale, helping organisations gather the evidence they need to understand and protect pollinator health.
+A survey on a single afternoon can miss insects that visit in the morning or emerge later in the season. Yannick Wurm founded [Sensibee](https://sensibee.io/) to record visits throughout the day without trapping or killing insects.
 
-## ARIA
+Solar-powered cameras have taken more than 100 million photographs. At [King’s Cross in London](https://sensibee.io/blog/kings-cross-fourth-sensibee-deployment), four cameras let the estate compare activity across green spaces. Changes in the mix of insects and the frequency of visits help assess the health of local pollinator communities.
 
-Yannick Wurm is a Programme Director at the UK's [Advanced Research + Invention Agency (ARIA)](https://www.aria.org.uk/). He leads the [Engineering Ecosystem Resilience](https://engineeringecosystemresilience.org/) programme, which brings together scientists and technologists to develop new capabilities for understanding, forecasting and strengthening ecosystem resilience.
+## Engineering ecosystem resilience at ARIA
+{: #aria}
+
+Could peat moss survive longer droughts? Could ash trees better withstand disease? These are two of the questions [teams funded by ARIA](https://engineeringecosystemresilience.org/updates/accelerated-adaptation-funded-projects/) are exploring.
+
+As a programme director at the UK’s Advanced Research and Invention Agency, Yannick leads [Accelerated Adaptation](https://engineeringecosystemresilience.org/programme/). The programme has up to £54 million to investigate whether wild species can adapt faster and what the ecological and ethical consequences might be. It grew out of the wider [Engineering Ecosystem Resilience](https://engineeringecosystemresilience.org/) work.
 
 ## SequenceServer
 
-[SequenceServer](https://sequenceserver.com/) makes BLAST—one of biology's most widely used sequence-analysis tools—easy to set up, use and share. Developed by our team with a strong focus on visualisation and user experience, it helps researchers and biotechnology organisations turn their own sequence data into insight and is used by thousands of people each day.
+A biologist who has just sequenced a genome may want collaborators to search it before the data are public. [SequenceServer](https://sequenceserver.com/) lets a team set up BLAST searches against its own DNA and protein sequences, explore matches visually and share results.
+
+Anurag Priyam led development in the lab. The [2019 paper](/publications/SequenceServer-BLAST-analysis-server-for-unpublished-and-custom-data/) describes the original interface. Researchers at hundreds of organisations now use the software.
 
 ## Consultancy
 
-We provide consultancy in bioinformatics and genomics, helping private- and public-sector organisations choose appropriate molecular and computational approaches and turn complex data into robust conclusions. Our expertise includes population genomics, genome assembly, gene expression, gene prediction, data visualisation, reproducible analysis and the trade-offs and limitations of different data types and algorithms. References and example projects are available on request; if your project needs help, [contact Yannick](mailto:y.wurm@qmul.ac.uk).
+We advise public and private organisations on making the most of modern molecular data and AI tooling for biological challenges. To discuss a project, [email Yannick Wurm](mailto:{{ site.author.email }}).
