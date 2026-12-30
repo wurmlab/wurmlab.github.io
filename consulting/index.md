@@ -14,8 +14,6 @@ description: Field monitoring with Sensibee, ecosystem resilience at ARIA, genom
   <figcaption class="mt-2">Bumblebees in the lab. Photograph by T. J. Colgan.</figcaption>
 </figure>
 
-We study [how individual bees respond to pesticides](/publications/neonicotinoid-insecticides-change-gene-expression-in-caste-specific-manners/). But how do you tell whether a whole pollinator community is thriving? That question took our work beyond the lab.
-
 ## Sensibee
 
 A survey on a single afternoon can miss insects that visit in the morning or emerge later in the season. Yannick Wurm founded [Sensibee](https://sensibee.io/) to record visits throughout the day without trapping or killing insects.
@@ -37,4 +35,4 @@ Anurag Priyam led development in the lab. The [2019 paper](/publications/Sequenc
 
 ## Consultancy
 
-We advise public and private organisations on study design, population genomics, genome assembly, gene expression, visualisation and reproducible analysis. To discuss a project, [email Yannick Wurm](mailto:{{ site.author.email }}) with the question you need to answer, the data you have and the decision the analysis will inform.
+We advise public and private organisations on making the most of modern molecular data and AI tooling for biological challenges. To discuss a project, [email Yannick Wurm](mailto:{{ site.author.email }}).
