@@ -14,6 +14,8 @@ description: Field monitoring with Sensibee, ecosystem resilience at ARIA, genom
   <figcaption class="mt-2">Bumblebees in the lab. Photograph by T. J. Colgan.</figcaption>
 </figure>
 
+Sometimes, a publication isn't the best way to make broad impact.
+
 ## Sensibee
 
 A survey on a single afternoon can miss insects that visit in the morning or emerge later in the season. Yannick Wurm founded [Sensibee](https://sensibee.io/) to record visits throughout the day without trapping or killing insects.
