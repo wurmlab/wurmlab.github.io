@@ -836,32 +836,96 @@ ul.doi-badges li svg {
   }
 }
 
-.paper-list > li {
-  border-top: 1px solid #ced8de;
-  padding: 14px 10px;
-  clear: both;
+.paper-header,
+#paper-filters:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 12px;
+  margin-bottom: 12px;
 }
 
-.paper-list > li::after {
-  content: "";
-  display: block;
-  clear: both;
+.lab-section main .paper-header h1 {
+  margin-bottom: 0;
+}
+
+#paper-filters {
+  font-size: 15px;
+}
+
+#paper-query {
+  flex: 0 1 24rem;
+}
+
+#paper-type {
+  width: auto;
+}
+
+.paper-list {
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.lab-section main .paper-list li {
+  margin-top: 0;
+}
+
+.paper-list > li {
+  position: relative;
+  padding: 5px;
+  margin-bottom: 3px;
+}
+
+.paper-list > li:has(.img-publication) {
+  padding-right: calc(10px + var(--figure-width));
 }
 
 .paper-list .featured-paper {
-  background: #f3f6f8;
+  background: #eee;
+  margin-bottom: 8px;
 }
 
-.paper-list > li > a {
-  margin-right: 10px;
+.lab-section main .paper-list a,
+.lab-section .paper-list summary {
+  color: #000;
+  text-underline-offset: auto;
 }
 
-.paper-list img {
-  float: right;
-  width: min(25%, 150px);
-  margin-left: 12px;
-}
-
+.lab-section .paper-list summary,
 .paper-list details {
-  margin-top: 6px;
+  display: inline;
+  font-weight: normal;
+}
+
+.paper-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.paper-list details p {
+  margin: 6px 0;
+}
+
+.paper-list .img-publication {
+  width: var(--figure-width);
+}
+
+.paper-list .img-publication img {
+  width: 100%;
+  max-height: 4.2em;
+  object-fit: contain;
+  object-position: top right;
+}
+
+@media (hover: hover) {
+  .paper-list .img-publication:hover {
+    width: min(80%, 650px);
+    /* Move the enlarged figure up only as far as needed to fit the window. */
+    transform: translateY(min(0px, calc(100vh - var(--figure-top, 0px) - 100% - 8px)));
+  }
+
+  .paper-list .img-publication:hover img {
+    display: block;
+    background: white;
+    max-height: calc(100vh - 16px);
+  }
 }
